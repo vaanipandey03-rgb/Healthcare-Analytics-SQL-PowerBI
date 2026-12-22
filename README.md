@@ -77,3 +77,15 @@ Implemented slicers to explore the dashboard by:
 This project provided practical experience in SQL-based data cleaning, data analysis and interactive dashboard development using Power BI.
 
 It helped develop analytical thinking and the ability to convert raw data into meaningful business insights.
+
+
+## Dashboard Preview
+
+### 1. Healthcare Overview
+![Healthcare Overview](Healthcare_Overview.png)
+
+### 2. Billing Analysis
+![Billing Analysis](Billing_Analysis.png)
+
+### 3. Key Insights
+![Key Insights](Key_Insights.png)
